@@ -42,3 +42,4 @@ The application requires `shiny` and `shinydashboard`. After installation, the a
 ```
 shiny::runApp(appDir)
 ```
+
