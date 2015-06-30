@@ -12,7 +12,7 @@ Coefficient data refers to the Leontief inverse for value-added (as opposed to e
 
 ## Impact of trade between two countries on another country
 
-![matrix](assets/diagrams/icio_country_dimension.svg)
+![matrix](assets/diagrams/icio_country_dimension.png)
 
 ## Data types
 
@@ -25,14 +25,14 @@ Coefficient data refers to the Leontief inverse for value-added (as opposed to e
 * Rows: `2346` (62 countries + 7 partial * 34 industries)
 * Columns: `69` (62 countries + 7 partial)
 
-![matrix](assets/diagrams/matrix_234_69.svg)
+![matrix](assets/diagrams/matrix_234_69.png)
 
 ## Coefficient Data Structure
 
 * Rows: `2346` (62 countries + 7 partial * 34 industries)
 * Columns: `2108` (62 countries * 34 industries)
 
-![matrix](assets/diagrams/matrix_234_210.svg)
+![matrix](assets/diagrams/matrix_234_210.png)
 
 ## Data dimensions
 
