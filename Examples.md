@@ -17,7 +17,7 @@ The example is using following parameter configuration:
 
 ### UI Example: Gross Exports
 
-![screenshot](/assets/screenshots/icioapp2015-gross-exports-2005-c15t37-mex-eu28-mex.png)
+![screenshot](assets/screenshots/icioapp2015-gross-exports-2005-c15t37-mex-eu28-mex.png)
 
 ### Interpretation
 
@@ -35,9 +35,9 @@ Mexican exports of manufacturing industries (C15T37),
 
 #### Industries x Countries
 
-![screenshot](wiki/assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28-mex.png)
+![screenshot](assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28-mex.png)
 
 #### Countries x Industries
 
-![screenshot](/assets/screenshots/icioapp2015-couSindS-swap-gross-exports-2005-c15t37-mex-eu28-mex.png)
+![screenshot](assets/screenshots/icioapp2015-couSindS-swap-gross-exports-2005-c15t37-mex-eu28-mex.png)
 
