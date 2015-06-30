@@ -35,7 +35,7 @@ Mexican exports of manufacturing industries (C15T37),
 
 #### Industries x Countries
 
-![screenshot](/assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28-mex.png)
+![screenshot](wiki/assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28-mex.png)
 
 #### Countries x Industries
 
