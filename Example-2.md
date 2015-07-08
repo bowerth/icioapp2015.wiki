@@ -23,16 +23,14 @@ The two result dimensions are value-added source country and value-added source 
 
 Selected export industries are highlighted in the plot.
 
-#### Industries x Countries
-
-![screenshot](assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28-mex.png)
-
-#### Countries x Industries
-
-![screenshot](assets/screenshots/icioapp2015-couSindS-swap-gross-exports-2005-c15t37-mex-eu28-mex.png)
-
 ### Downloading results
 
 Files for download are available in csv format.
 
 The data layout corresponds to the mosaic plot.
+
+<!-- ### Chart examples -->
+
+![Industries x Countries](assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28-mex.png)
+
+![Countries x Industries](assets/screenshots/icioapp2015-couSindS-swap-gross-exports-2005-c15t37-mex-eu28-mex.png)
