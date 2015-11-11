@@ -18,7 +18,7 @@ For the world economy, for 2005, what was the value added per industry generated
 | Source Country / Region | WOR      | Country where value-added is generated      |
 
 ![screenshot](assets/screenshots/icioapp2015-gross-exports-2005-c15t37-mex-eu28-wor.png)
-
+                                 
 ### Displaying results
 
 Results can be displayed either by industry or by country depending on the selection made to 'Result Source Dimension'.
