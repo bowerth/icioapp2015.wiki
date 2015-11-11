@@ -31,6 +31,6 @@ The data layout corresponds to the mosaic plot.
 
 <!-- ### Chart examples -->
 
-![Industries x Countries](assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28-mex.png)
+![Industries x Countries](assets/screenshots/icioapp2015-couSindS-gross-exports-2005-c15t37-mex-eu28.png)
 
-![Countries x Industries](assets/screenshots/icioapp2015-couSindS-swap-gross-exports-2005-c15t37-mex-eu28-mex.png)
+![Countries x Industries](assets/screenshots/icioapp2015-couSindS-swap-gross-exports-2005-c15t37-mex-eu28.png)
